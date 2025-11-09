@@ -1,0 +1,163 @@
+:root {
+  --black: #000000;
+  --golden: #EABE3F;
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--black);
+  color: var(--golden);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2em;
+}
+
+h1 {
+  color: var(--golden);
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+
+a.inicio {
+  color: var(--golden);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a.inicio:hover {
+  text-decoration: underline;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2em;
+  background-color: #111;
+  border: 2px solid var(--golden);
+  border-radius: 10px;
+  padding: 1.5em;
+  box-shadow: 0 0 15px rgba(234, 190, 63, 0.3);
+}
+
+.images-and-sizes img {
+  width: 250px;
+  border-radius: 10px;
+  border: 2px solid var(--golden);
+}
+
+.pick {
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 1em;
+}
+
+.tallas {
+  display: flex;
+  gap: 0.5em;
+  margin-top: 0.5em;
+}
+
+.tallas span {
+  border: 1px solid var(--golden);
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.tallas span:hover {
+  background: var(--golden);
+  color: var(--black);
+}
+
+.product h2 {
+  color: var(--golden);
+  margin-bottom: 0.3em;
+}
+
+.product h3 {
+  color: var(--golden);
+  font-size: 1.2em;
+  margin-bottom: 0.5em;
+}
+
+.description {
+  color: var(--white);
+  font-size: 0.9em;
+  text-align: justify;
+  margin-bottom: 1em;
+}
+
+button.add {
+  background: var(--golden);
+  color: var(--black);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.add:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+a {
+    color: var(--golden);
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    color: var(--white);
+text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 8px 16px;
+  border: 1px solid #FFD700;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #FFD700;
+  color: black;
+}
+
+.colores {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.colores span {
+  border: 2px solid #FFD700;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #FFD700;
+}
+
+.colores span:hover {
+  background-color: #FFD700;
+  color: black;
+  transform: scale(1.1);
+}
